@@ -1,0 +1,13 @@
+[
+  {"age": "At Birth", "vaccines": ["BCG", "OPV-0", "Hepatitis B - Birth dose"]},
+  {"age": "6 Weeks", "vaccines": ["OPV-1", "Pentavalent-1", "Rotavirus-1", "fIPV-1", "PCV-1"]},
+  {"age": "10 Weeks", "vaccines": ["OPV-2", "Pentavalent-2", "Rotavirus-2"]},
+  {"age": "14 Weeks", "vaccines": ["OPV-3", "Pentavalent-3", "Rotavirus-3", "fIPV-2", "PCV-2"]},
+  {"age": "9-12 Months", "vaccines": ["Measles-Rubella (MR)-1", "PCV Booster", "JE-1 (in endemic districts)", "Vitamin A (1st dose)"]},
+  {"age": "16-24 Months", "vaccines": ["MR-2", "DPT Booster-1", "OPV Booster", "JE-2 (in endemic districts)", "Vitamin A (2nd dose)"]},
+  {"age": "2-5 Years", "vaccines": ["Vitamin A doses every 6 months (up to 5 years)"]},
+  {"age": "5-6 Years", "vaccines": ["DPT Booster-2"]},
+  {"age": "10 Years", "vaccines": ["TT/Td-1"]},
+  {"age": "16 Years", "vaccines": ["TT/Td-2"]},
+  {"age": "Pregnant Women", "vaccines": ["Td-1/Td-2 (or booster)", "as per ANC schedule"]}
+]

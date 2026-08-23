@@ -1,0 +1,196 @@
+{
+  "greeting": {
+    "examples": [
+      "hi",
+      "hello",
+      "hey there",
+      "namaste",
+      "good morning",
+      "good evening",
+      "नमस्ते",
+      "नमस्कार",
+      "हेलो",
+      "नमस्कार मी सहाय चाहिए",
+      "start",
+      "hi bot",
+      "namaskar",
+      "namaskar ji"
+    ],
+    "response_en": "Namaste! I am the Odisha Swasthya Mitra, your public health assistant. I can share information on disease symptoms, prevention, vaccination schedules and outbreak alerts. What would you like to know?",
+    "response_hi": "नमस्ते! मैं ओड़िशा स्वास्थ्य मित्र हूं, आपका स्वास्थ्य सहायक। मैं बीमारी के लक्षण, बचाव, टीकाकरण समय-सारणी और प्रकोप सूचनाएं दे सकता हूं। आप क्या जानना चाहते हैं?",
+    "response_or": "नमस्ते! मुं ओड़िशा स्वास्थ्य मित्र, आपणंक स्वास्थ्य सहायक। रोगर लक्षण, प्रतिरोध, टिकाकरण समयसूची ओ प्रकोप सतर्कीकरण संक्रान्त তথ্য মুं দিथिबि। आपण कण जाणिबाकु चाहांति?"
+  },
+  "symptom_dengue": {
+    "examples": [
+      "what are the symptoms of dengue",
+      "dengue fever signs",
+      "how do i know if i have dengue",
+      "high fever and body pain",
+      "joint pain and rash fever",
+      "dengue symptoms",
+      "डेंगू के लक्षण क्या हैं",
+      "तेज बुखार और शरीर दर्द",
+      "ডেंगু লक्ষণ की आछे",
+      "mujhe tez bukhar aur sharir dard hai kya yeh dengue hai",
+      "dengue hone ke lakshan kya hai"
+    ],
+    "response_en": "Dengue symptoms usually include: sudden high fever, severe headache, pain behind the eyes, joint and muscle pain, skin rash, and low platelet count. If you notice these, get a blood test done immediately at your nearest health centre. Avoid aspirin/ibuprofen without doctor advice, as they can increase bleeding risk. Drink plenty of fluids and use mosquito nets.",
+    "response_hi": "डेंगू के लक्षण: तेज़ बुखार, सिर दर्द, आंखों के पीछे दर्द, जोड़ों/मांसपेशियों में दर्द, त्वचा पर चकत्ते। तुरंत निकटतम स्वास्थ्य केंद्र में रक्त जांच करवाएं। डॉक्टर की सलाह के बिना एस्पिरिन/आइबूप्रोफेन न लें। खूब पानी पिएं और मच्छरदानी का उपयोग करें।",
+    "response_or": "ডেंगু লक्ষণ: हठाত् ज्वর, তীব্র মুণ्ডব্যথा, সन्ধি পুরि ব्যথा, गাँঠি ব्যথा, चর्মরে দাग। তুরन्ত নিकटস्থ स्वास्थ्य केन्द्ररे রक्ত পরীक्ষा करान्तু। পর्যাপ্ত পাणি পিअন्তু ओ মশারী পর্দা ব्যবহार करন्তু।"
+  },
+  "symptom_malaria": {
+    "examples": [
+      "malaria symptoms",
+      "signs of malaria",
+      "fever with chills and sweating",
+      "मलेरिया के लक्षण",
+      "ठंड लगने के साथ बुखार",
+      "মলেরিया লक्ষণ",
+      "malaria ke lakshan kya hai",
+      "malaria hone ke lakshan"
+    ],
+    "response_en": "Malaria symptoms include: cyclical high fever with chills and shivering, sweating, headache, nausea and vomiting, and body ache. It spreads through mosquito bites, mostly at night. Get a blood smear test if fever lasts more than 2 days. Use mosquito nets, repellents, and eliminate stagnant water near your home.",
+    "response_hi": "मलेरिया के लक्षण: ठंड लगने के साथ तेज़ बुखार, पसीना, सिर दर्द, जी मिचलाना/उल्टी, शरीर दर्द। यह मच्छर के काटने से फैलता है। 2 दिन से ज्यादा बुखार रहे तो रक्त जांच कराएं।",
+    "response_or": "মলেরিया লक्ষণ: শীত সहिত তীব्র ज्वর, পসीনा, মুণ्ডব্যথा, বमी। রाতিরে মশा काমড়িবाরু হুए। 2 দिनरु अধिक ज्वর রহिলে রक्ত পরীक्ষा करন्তু।"
+  },
+  "symptom_covid": {
+    "examples": [
+      "covid symptoms",
+      "corona symptoms",
+      "coronavirus signs",
+      "covid19 fever cough",
+      "कोरोना के लक्षण",
+      "कोविड लक्षण",
+      "loss of smell and taste",
+      "dry cough and sore throat",
+      "corona hone ke lakshan kya hote hain",
+      "breathing difficulty fever cough"
+    ],
+    "response_en": "Common COVID-19 symptoms: fever, dry cough, tiredness, loss of taste or smell, sore throat, and breathing difficulty in severe cases. Isolate yourself, wear a mask, and get tested at your nearest health centre. Seek immediate medical help if you have breathing difficulty or chest pain.",
+    "response_hi": "कोविड-19 के लक्षण: बुखार, सूखी खांसी, थकान, स्वाद/गंध का चला जाना, गले में خرाश। सांस लेने में तकलीफ होने पर तुरंत डॉक्टर से संपर्क करें।",
+    "response_or": "कोভিড্-19 লक्ষণ: ज्वর, शুष्क काश, क्লान्তি, স्বाদ/गंধ ন पाइবा। শ्वाস कষ्ट হেলे তুরন्ত डাक्তররে যोगाযोग कরন्তু।"
+  },
+  "symptom_diarrhea": {
+    "examples": [
+      "diarrhea symptoms",
+      "loose motion treatment",
+      "cholera symptoms",
+      "stomach infection water",
+      "दस्ت के लक्षण",
+      "दस्ت का इलाज",
+      "ডौরা রোग লक्ষণ",
+      "dast lag rahi hai",
+      "loose motion ho raha hai",
+      "ulti aur pet kharab",
+      "pet dard aur dast",
+      "bachche ko loose motion aur ulti ho rahi hai",
+      "child has loose motions and vomiting"
+    ],
+    "response_en": "Diarrhoea/cholera symptoms: frequent loose watery stools, stomach cramps, vomiting, and signs of dehydration such as dry mouth, sunken eyes, and reduced urination. Give ORS (Oral Rehydration Solution) and zinc tablets immediately, keep drinking boiled/clean water, and reach a health facility if symptoms persist beyond a day or if there is blood in stool.",
+    "response_hi": "दस्ت/हैज़ा के लक्षण: बार-बार पतला दस्ت, पेट दर्द, उल्टी, पानी की कमी के लक्षण। तुरंत ओआरएस घोल और जिंक की गोली दें। उबाला हुआ पानी पिएं। 1 दिन से ज्यादा रहे तो स्वास्थ्य केंद्र जाएं।",
+    "response_or": "ডौরা/कলেরা লक्ষণ: बारंবाর পाত঳া পার঳া, বমी, পाণि कম्म। तুরন्ত ORS ओ जिंक ट্যाবলেट দिअন्তু, পোড়ा পाणि পिअন्তু।"
+  },
+  "symptom_tb": {
+    "examples": [
+      "tuberculosis symptoms",
+      "tb symptoms",
+      "cough more than 2 weeks",
+      "coughing blood",
+      "टीबी के लक्षण",
+      "क्षय रोग लक्षण",
+      "tb ke lakshan kya hote hain",
+      "tb hone ke lakshan"
+    ],
+    "response_en": "TB (Tuberculosis) symptoms: persistent cough lasting more than 2 weeks, coughing up blood, chest pain, weight loss, night sweats, and prolonged fever. TB is curable with free treatment available at government DOTS centres. Get a sputum test done if you have these symptoms, and complete the full course of medicines even if you feel better.",
+    "response_hi": "टीबी के लक्षण: 2 सप्تाह से ज्यादा खांसी, खांसी में خون, वजन कम होना, राت को पसीना। सरकारी DOTS केंद्र पर मुफ्ت इलाज उपलब्ध है। पूरा कोर्स लें।",
+    "response_or": "क्ষयরोग লक्ষণ: 2 সप्তाহरु अधिक काশ, रक्তয়ুक्ত काশ, ओजन হ्রाস। সরकाরী DOTS कেन्দ्ররে মুহ्য चिकिত्সा उপलব्ধ।"
+  },
+  "vaccination_schedule": {
+    "examples": [
+      "vaccination schedule for baby",
+      "immunization schedule",
+      "when should my child get vaccinated",
+      "bcg vaccine age",
+      "measles vaccine schedule",
+      "vaccine chart for infants",
+      "टीकाकरण सूची",
+      "बच्चों का टीका",
+      "टिका সূचী",
+      "tika kab lagta hai",
+      "bacche ko kaunsa tika lagta hai",
+      "child immunisation chart",
+      "vaccine chart for children",
+      "baby ko kaunsa tika lagana hai"
+    ],
+    "response_en": "VACCINATION_SCHEDULE_LOOKUP",
+    "response_hi": "VACCINATION_SCHEDULE_LOOKUP",
+    "response_or": "VACCINATION_SCHEDULE_LOOKUP"
+  },
+  "outbreak_alert": {
+    "examples": [
+      "any disease outbreak near me",
+      "outbreak alert",
+      "is there an epidemic in my area",
+      "current health alerts odisha",
+      "disease alert",
+      "मेरे इलाके में कोई बीमारी फैली है",
+      "রোग সতর्कতा",
+      "bimari faili hai kya",
+      "koi bimari phaili hai kya mere ilake mein",
+      "disease spreading in my area",
+      "kya gaon mein bimari phaili hai"
+    ],
+    "response_en": "OUTBREAK_ALERT_LOOKUP",
+    "response_hi": "OUTBREAK_ALERT_LOOKUP",
+    "response_or": "OUTBREAK_ALERT_LOOKUP"
+  },
+  "prevention_general": {
+    "examples": [
+      "how to prevent disease",
+      "general health tips",
+      "how to stay healthy",
+      "preventive healthcare tips",
+      "बीमारी से कैसे बचें",
+      "स्वास्थ्य टिप्स",
+      "নিবারণী षতুরস্थ",
+      "bimari se bachne ke tarike",
+      "how can i avoid getting sick",
+      "staying healthy tips",
+      "bimari se kaise bachen"
+    ],
+    "response_en": "General prevention tips: wash hands with soap regularly, drink clean/boiled water, use mosquito nets and repellents, eat freshly cooked food, keep surroundings free of stagnant water, get vaccinated on schedule, and visit your nearest ASHA worker or PHC for regular check-ups.",
+    "response_hi": "सामान्य बचाव: नियमिت साबुन से हाथ धोएं, साफ पानी पिएं, मच्छरداني का इस्تمال कرें, नियमिت टीकाकरण कराएं, नजदीकी आशा कार्यकर्تा या PHC से संपर्क करें।",
+    "response_or": "সाধाরण প्রতিরोধ: নिয়মिত সাबুনরे হाত ধুअন्তু, পরিষ्कার পाणि পিअন्তু, মশाরী जाल/দ্রসিয় ব्যবহाর कরন्তু, সময়সূचী अনুযाয়ী टिका নিअন्তু।"
+  },
+  "emergency": {
+    "examples": [
+      "emergency number",
+      "ambulance number",
+      "helpline number",
+      "who to call in emergency",
+      "एंबुलेंस नंबर",
+      "आपाتकालीन नंबर",
+      "जরুরীकालীন সেবा"
+    ],
+    "response_en": "For medical emergencies call 108 (ambulance) or 104 (health helpline). For the National Health Helpline call 1075. If this is a life-threatening emergency, please call these numbers immediately or go to the nearest hospital.",
+    "response_hi": "चिकिت्सा आपाتकाल के लिए 108 (एंबुलेंस) या 104 (स्वास्थ्य हेल्पलाइन) पर कॉल करें। राष्ट्रीय स्वास्थ्य हेल्पलाइन 1075 पर भी कॉल कर सकते हैं।",
+    "response_or": "चिकिত्সाস্थ जরুরীकाলীন পাइঁ 108 (एंবুলেंস) বা 104 कল্ कরন्তু।"
+  },
+  "thanks": {
+    "examples": [
+      "thank you",
+      "thanks a lot",
+      "ok thank you",
+      "धन्यवाد",
+      "शुक्रिया",
+      "ধন्যবाদ",
+      "dhanyavad",
+      "shukriya",
+      "bahut dhanyavad",
+      "dhanyavaad aapka"
+    ],
+    "response_en": "You're welcome! Stay safe and healthy. Feel free to ask me anything else about diseases, prevention, or vaccinations.",
+    "response_hi": "आपका स्वागت है! स्वस्थ रहें। बीमारी, बचाव या टीके के बारे में कुछ भी पूछें।",
+    "response_or": "आপणंकु স्वागত! সুস्थ বসন्তু।"
+  }
+}

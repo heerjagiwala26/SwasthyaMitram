@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "district": "Khordha",
+    "disease": "Dengue",
+    "severity": "Moderate",
+    "message": "Rise in dengue cases reported in Khordha district. Residents advised to eliminate stagnant water and use mosquito nets.",
+    "issued_on": "2026-07-05",
+    "source": "Integrated Health Information Platform (IHIP), Govt. of Odisha - Simulated"
+  },
+  {
+    "id": 2,
+    "district": "Ganjam",
+    "disease": "Diarrhoea",
+    "severity": "High",
+    "message": "Diarrhoea outbreak reported in coastal blocks of Ganjam district following heavy rains. Drink only boiled/treated water.",
+    "issued_on": "2026-07-08",
+    "source": "Integrated Health Information Platform (IHIP), Govt. of Odisha - Simulated"
+  }
+]
